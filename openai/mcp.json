@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "readability": {
+      "type": "streamable-http",
+      "url": "https://readability-api.togeprii.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://readability-app.togeprii.com/oauth/authorize",
+            "tokenUrl": "https://readability-app.togeprii.com/oauth/token",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
+    }
+  }
+}

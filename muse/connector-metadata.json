@@ -1,0 +1,39 @@
+{
+  "name": "Readability",
+  "slug": "readability",
+  "version": "1.0.0",
+  "publisher": "YGGD LLC",
+  "short_description": "Prepaid Markdown prose and diagram readability audits over Remote MCP.",
+  "long_description": "Readability audits Markdown specs, guides, articles, and linked PNG/JPEG diagrams for sentence clarity, jargon, structure, and diagram legibility. Requires prepaid credit packs starting at $5 for 200 audits via https://readability-app.togeprii.com/ (zero subscriptions; zero-cost balance checks).",
+  "mcp_url": "https://readability-api.togeprii.com/mcp",
+  "oauth_authorization_server": "https://readability-app.togeprii.com/.well-known/oauth-authorization-server",
+  "website_url": "https://readability.togeprii.com",
+  "docs_url": "https://readability.togeprii.com/docs",
+  "privacy_policy_url": "https://readability.togeprii.com/privacy",
+  "terms_of_service_url": "https://readability.togeprii.com/terms",
+  "support_email": "support@togeprii.com",
+  "icon_path": "assets/icon-512-dark-tile.png",
+  "icon_dark_path": "assets/icon-512.png",
+  "accepts_payments": false,
+  "external_billing_disclosure": "No in-platform billing. Users purchase prepaid credit packs starting at $5 for 200 audits (zero subscriptions) on https://readability-app.togeprii.com/.",
+  "tools": [
+    {
+      "name": "readability_audit",
+      "title": "Audit Document Readability",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": true,
+      "credit_cost": 1
+    },
+    {
+      "name": "readability_balance",
+      "title": "Check Readability Credit Balance",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false,
+      "credit_cost": 0
+    }
+  ]
+}

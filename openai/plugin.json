@@ -1,0 +1,93 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "readability",
+  "version": "1.0.0",
+  "description": "Audit Markdown documents and linked diagrams for clarity, structure, and audience fit over Remote MCP.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Readability",
+        "shortDescription": "Prepaid prose and diagram readability audits for Markdown drafts.",
+        "longDescription": "Readability checks Markdown specs, PRDs, guides, articles, and linked PNG/JPEG diagrams for sentence clarity, jargon, structure, and visual legibility. Requires a Readability account with prepaid credit packs starting at $5 for 200 audits at https://readability-app.togeprii.com/ (zero subscriptions; balance checks cost 0 credits).",
+        "developerName": "YGGD LLC",
+        "category": "Productivity",
+        "capabilities": [
+          "readability_audit",
+          "readability_balance"
+        ],
+        "websiteURL": "https://readability.togeprii.com",
+        "supportURL": "https://readability.togeprii.com/docs",
+        "privacyPolicyURL": "https://readability.togeprii.com/privacy",
+        "termsOfServiceURL": "https://readability.togeprii.com/terms",
+        "defaultPrompt": "Audit this Markdown document for readability, jargon, and structural clarity, then summarize the highest-priority fixes by line range.",
+        "brandColor": "#1B6DE3",
+        "brandColorDark": "#2E85F8",
+        "composerIcon": "./assets/icon-512-dark-tile.png",
+        "composerIconDark": "./assets/icon-512.png",
+        "logo": "./assets/icon-512-dark-tile.png",
+        "logoDark": "./assets/icon-512.png"
+      },
+      "onboardingSkill": "./skills/readability-audit/SKILL.md",
+      "review": {
+        "test_cases": [
+          {
+            "type": "positive",
+            "prompt": "Check my remaining Readability credit balance before running any audits.",
+            "expected_tool": "readability_balance"
+          },
+          {
+            "type": "positive",
+            "prompt": "Run a readability audit on this technical design doc with the spec profile and list concrete line-level fixes.",
+            "expected_tool": "readability_audit"
+          },
+          {
+            "type": "positive",
+            "prompt": "Audit this user guide for unexplained jargon and dense paragraphs, accepting the product term 'OAuth'.",
+            "expected_tool": "readability_audit"
+          },
+          {
+            "type": "positive",
+            "prompt": "Review this architecture note and its attached PNG flowchart for prose clarity and diagram legibility.",
+            "expected_tool": "readability_audit"
+          },
+          {
+            "type": "positive",
+            "prompt": "Check whether this product announcement essay reads cleanly for a general audience using auto profile detection.",
+            "expected_tool": "readability_audit"
+          },
+          {
+            "type": "negative",
+            "prompt": "What is the current weather in San Francisco?",
+            "expected_tool": null
+          },
+          {
+            "type": "negative",
+            "prompt": "Write a Python function that computes Fibonacci numbers.",
+            "expected_tool": null
+          },
+          {
+            "type": "negative",
+            "prompt": "Translate this short greeting from English to Spanish.",
+            "expected_tool": null
+          }
+        ],
+        "demo_recording_url": "https://readability.togeprii.com/docs#remote-mcp",
+        "commerce": false,
+        "commerce_description": "No in-chat checkout. Users purchase non-expiring prepaid credit packs starting at $5 for 200 audits (zero subscriptions) on the external Readability Console at https://readability-app.togeprii.com/."
+      },
+      "publication": {
+        "countries": [
+          "US",
+          "CA",
+          "GB",
+          "AU",
+          "DE",
+          "FR",
+          "JP",
+          "SG"
+        ],
+        "release_notes": "Initial v1.0.0 release with Streamable HTTP Remote MCP, OAuth 2.1 PKCE sign-in, readability_audit, and zero-cost readability_balance."
+      }
+    }
+  }
+}

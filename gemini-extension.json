@@ -1,0 +1,12 @@
+{
+  "name": "readability",
+  "version": "1.0.0",
+  "description": "Audit Markdown documents and linked diagrams for clarity, readability, and structure using Readability over Remote MCP (prepaid credits starting at $5 for 200 audits; zero subscriptions).",
+  "contextFileName": "skills/readability-audit/SKILL.md",
+  "mcpServers": {
+    "readability": {
+      "httpUrl": "https://readability-api.togeprii.com/mcp",
+      "description": "Readability Remote MCP server (readability_audit and readability_balance via OAuth 2.1)."
+    }
+  }
+}

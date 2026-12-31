@@ -1,0 +1,16 @@
+{
+  "name": "togeprii-readability",
+  "owner": {
+    "name": "YGGD LLC",
+    "url": "https://readability.togeprii.com"
+  },
+  "plugins": [
+    {
+      "name": "readability",
+      "source": "./",
+      "description": "Audit Markdown documents and linked diagrams over Remote MCP with OAuth 2.1 (prepaid credits starting at $5 for 200 audits; zero subscriptions).",
+      "version": "1.0.0",
+      "homepage": "https://readability.togeprii.com/docs"
+    }
+  ]
+}

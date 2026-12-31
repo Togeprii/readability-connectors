@@ -1,0 +1,16 @@
+{
+  "name": "readability",
+  "version": "1.0.0",
+  "description": "Audit Markdown documents and linked diagrams for clarity, structure, and visual legibility via Readability Remote MCP.",
+  "author": {
+    "name": "YGGD LLC",
+    "url": "https://readability.togeprii.com"
+  },
+  "homepage": "https://readability.togeprii.com/docs",
+  "repository": "https://github.com/Togeprii/readability-connectors",
+  "license": "MIT",
+  "skills": [
+    "./skills/readability-audit"
+  ],
+  "mcpServers": "./.mcp.json"
+}

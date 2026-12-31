@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "readability": {
+      "type": "http",
+      "url": "https://readability-api.togeprii.com/mcp"
+    }
+  }
+}
